@@ -1,0 +1,7 @@
+{
+  "name": "MemorEase (Hindi + English UI)",
+  "description": "An application to help with memorization. Users can input text or an image, record themselves reading the content, and then play it back for focused revision. Sessions can be saved and reviewed later in a library.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
